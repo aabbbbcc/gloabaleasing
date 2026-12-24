@@ -228,7 +228,14 @@ body.editing .wa{display:none!important}
 body.editing .rv{opacity:1!important;translate:none!important;transition:none!important}
 body.editing .s-hero *{animation:none!important}
 body.editing :is(.post,.svcard,.bn,.qk a,.chips2 a,.prod,.icard):hover{translate:none}
-@media print{.rv{opacity:1!important;translate:none!important}}
+@media print{.rv{opacity:1!important;translate:none!important}}.ed-add{display:none}
+body.editing .ed-add{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin:14px 0 0;padding:10px 18px;min-height:44px;border:2px dashed #2b6cff;border-radius:12px;background:rgba(43,108,255,.06);color:#2b6cff;font:600 14px Roboto,Arial,sans-serif;cursor:pointer}
+body.editing .ed-add:hover{background:rgba(43,108,255,.12)}
+body.editing .ed-add.padd{width:100%;min-height:64px;margin-top:20px}
+.adtx{display:block;margin-top:10px}
+body.editing .xdel{opacity:.35!important;outline:2px dashed #ef4444!important;outline-offset:3px;filter:grayscale(.6)}
+#ctx button.del{color:#b91c1c;border-color:#fecaca;background:#fff5f5}#ctx button.del:hover{background:#fee2e2;border-color:#fca5a5}
+
 .ptitle.pv7{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(90deg,#f2f7ff 35%,#e2edfc);padding:clamp(34px,4.2vw,60px) max(4vw,16px) clamp(30px,3.8vw,52px);border:0;border-bottom:1px solid #d3e2f7;margin:0}
 .ptitle.pv7 .pic{position:absolute;width:clamp(26px,2.8vw,42px);color:#114a92;opacity:.2;rotate:var(--r);z-index:-1;pointer-events:none}.ptitle.pv7 .pic svg{width:100%;display:block}
 .ptitle.pv7 h1{color:#0d2b57;font-size:clamp(28px,3.6vw,46px);line-height:1.05;letter-spacing:-.035em;max-width:15em}
@@ -256,7 +263,7 @@ const HEAD="<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=de
 const LS='gl-site-draft';
 const ART=JSON.parse(document.getElementById('art').textContent);
 const NEWS=[{"d": "07.07.2022", "t": "5-6 iyul 2022-ci il tarixlərində müxtəlif regionlarda (Qobustan, Cəlilabad, Masallı) müştərilər ilə keçirilmiş görüşlər.", "c": "Texnika", "x": "", "im": ["n1_1", "n1_2", "n1_3"]}, {"d": "07.06.2022", "t": "2-3 iyun 2022-ci il tarixlərində müxtəlif regionlarda (Kürdəmir, Ucar, Goranboy, Göygöl, Gədəbəy, Tovuz) müştərilər ilə keçirilmiş görüşlər.", "c": "Texnika", "x": "", "im": ["n2_1", "n2_2", "n2_3"]}, {"d": "07.06.2022", "t": "24-25 may 2022-ci il tarixlərində müxtəlif regionlarda (Qobustan, Qax, Balakən) müştərilər ilə keçirilmiş görüşlər.", "c": "Texnika", "x": "", "im": ["n3_1", "n3_2", "n3_3"]}, {"d": "16.05.2022", "t": "14 may 2022-ci il tarixində Xaçmaz rayonunda keçirilən “Yaz festivalı 2022”", "c": "Texnika", "x": "", "im": ["n4_1", "n4_2", "n4_3"]}, {"d": "11.04.2022", "t": "7-8 aprel 2022-ci il tarixlərində müxtəlif regionlarda (Şamaxı, Şəki) müştərilər ilə keçirilmiş görüşlər.", "c": "Texnika", "x": "", "im": ["n5_1", "n5_2", "n5_3"]}, {"d": "17.03.2022", "t": "4 mart 2022-ci il tarixində Quba rayonunda müştərilər ilə keçirilmiş görüşlər.", "c": "Texnika", "x": "", "im": ["n6_1", "n6_2", "n6_3"]}, {"d": "12.02.2022", "t": "27-28 yanvar 2022-ci il tarixlərində müxtəlif regionlarda (Qazax, Goranboy, Göygöl) müştərilər ilə keçirilmiş görüşlər.", "c": "Texnika", "x": "", "im": ["n7_1", "n7_2", "n7_3"]}, {"d": "07.01.2022", "t": "“Ağdamın azad olunmasına görə” medalı ilə təltif edilən əməkdaşımız haqqında.", "c": "Əməkdaşlarımız", "x": "«Global Leasing» QSC-nin əməkdaşı Nurlan Eynalov Elşad oğlu 2-ci Qarabağ müharibəsində şanlı döyüş yolu keçmiş, Tərtər və Ağdam rayonlarının bəzi yaşayış məntəqələrinin azad olunması istiqamətində vətən qarşısında öz borcunu yerinə yetirmişdir. Onun bu xidmətləri dəyər bilən xalqımız və Ali Baş Komandan cənab İlham Əliyev tərəfindən yüksək qiymətləndirilmiş, «Ağdamın azad olunmasına görə» medalı ilə təltif olunmuşdur.\nBiz əməkdaşımız Nurlan Eynalov Elşad oğlu ilə qürur duyur və vətən qarşısında borcunu layiqincə yerinə yetirdiyi üçün təşəkkür edirik.", "im": ["n8_1", "n8_2", "n8_3"]}, {"d": "28.10.2021", "t": "20-22 oktyabr 2021-ci il tarixlərində müxtəlif regionlarda (Kürdəmir, İmişli, Sabirabad, Goranboy, Göygöl, Şəmkir) müştərilər ilə keçirilmiş görüşlər.", "c": "Texnika", "x": "", "im": ["n9_1", "n9_2", "n9_3"]}, {"d": "11.06.2021", "t": "25-27 may 2021-ci il tarixlərində müxtəlif regionlarda (İmişli, Cəlilabad, Neftçala) müştərilər ilə keçirilmiş görüşlər", "c": "Texnika", "x": "", "im": ["n10_1", "n10_2", "n10_3"]}, {"d": "04.05.2021", "t": "28-30 aprel 2021-ci il tarixlərində müxtəlif regionlarda (Kürdəmir, Ağcabədi, Goranboy, Gəncə, Şəmkir) müştərilər ilə keçirilmiş görüşlər", "c": "Texnika", "x": "", "im": ["n11_1", "n11_2", "n11_3"]}, {"d": "01.03.2021", "t": "18-19 fevral 2021-ci il tarixlərində müxtəlif regionlarda (Goranboy, Gəncə, Göygöl, Şəmkir) müştərilər ilə keçirilmiş görüşlər.", "c": "Texnika", "x": "", "im": ["n12_1", "n12_2"]}, {"d": "02.02.2021", "t": "02.02.2021-ci il tarixində “Yaşma quşçuluq” müəssisəsində AKİA-nın nümayəndələri ilə birgə keçirilmiş monitorinq haqqında.", "c": "Texnika", "x": "", "im": ["n15_1", "n15_2", "n15_3"]}, {"d": "02.10.2020", "t": "24-25 sentyabr 2020-ci il tarixlərində müxtəlif regionlarda müştərilər ilə keçirilmiş görüşlər", "c": "Texnika", "x": "", "im": ["n13_1", "n13_2", "n13_3"]}, {"d": "08.02.2020", "t": "22-23 yanvar 2020-ci il tarixlərində müxtəlif regionlarda müştərilər ilə keçirilmiş görüşlər", "c": "Texnika", "x": "", "im": ["n14_1", "n14_2", "n14_3"]}];
-const VIEWS=[['','Ana səhifə'],['haqqimizda','Haqqımızda'],['hesabatlar','Maliyyə hesabatları'],['terefdaslar','Tərəfdaşlarımız'],['texnika','Texnika lizinqi'],['heyvandarliq','Damazlıq mal-qara'],['katalog','Məhsullar (Kataloq)'],['mehsul-1','Məhsul səhifəsi'],['xeberler','Xəbərlər'],['xeber-1','Xəbər səhifəsi'],['filiallar','Filiallar'],['elaqe','Əlaqə']];
+const VIEWS=[['','Ana səhifə'],['haqqimizda','Haqqımızda'],['hesabatlar','Maliyyə hesabatları'],['terefdaslar','Tərəfdaşlarımız'],['texnika','Texnika lizinqi'],['heyvandarliq','Damazlıq mal-qara'],['katalog','Məhsullar'],['mehsul-1','Məhsul səhifəsi'],['xeberler','Xəbərlər'],['xeber-1','Xəbər səhifəsi'],['filiallar','Filiallar'],['elaqe','Əlaqə']];
 const NAV=[['m1',''],['m2','haqqimizda',[['m2a','haqqimizda'],['m2b','hesabatlar'],['m2c','terefdaslar']]],['m3','texnika',[['m3a','texnika'],['m3b','heyvandarliq']]],['m4','katalog'],['m5','xeberler'],['m7','filiallar'],['m8','elaqe']];
 const CATS=[['traktor','Traktorlar'],['aqreqat','Aqreqatlar və qoşqular'],['heyvan','Damazlıq mal-qara']];
 const PR=[[1,'traktor','Mini traktor','g2'],[2,'traktor','Bağ traktoru','g11'],[3,'aqreqat','Traktor üçün mulçer','g12'],[4,'aqreqat','Kultivator «Matris Akras»','g3'],[5,'aqreqat','Kotan, 5 gövdəli eksantrik','g5'],[6,'aqreqat','Hidravlik freze «Matris Victoria»','g10'],[7,'aqreqat','Torpaq diyircəyi (katok)','g6'],[8,'heyvan','Damazlıq inək, Holştin cinsi','g1'],[9,'heyvan','Damazlıq inək, Simmental cinsi','g7'],[10,'heyvan','Damazlıq mal, Aberdin-Anqus cinsi','g8']];
@@ -280,7 +287,7 @@ bk_t:'Biz kimik?',bk_p:'Azərbaycan Respublikasının Prezidenti cənab İlham �
 hs_t:'Maliyyə hesabatları',hs_p:'Son 3 ilin illik maliyyə hesabatları və kənar audit rəyləri.',r25:'2025-ci il üzrə kənar audit hesabatı',r24:'2024-cü il üzrə kənar audit hesabatı',r23:'2023-cü il üzrə kənar audit hesabatı',r21:'2021-ci il üzrə kənar audit hesabatından çıxarış',r20:'2020-ci il üzrə kənar audit hesabatından çıxarış',r19:'2019-cu il üzrə kənar audit hesabatından çıxarış',rs_ok:'PDF',rs_no:'Əlavə ediləcək',hs_ar:'Arxiv',
 tx_t:'Texnika, maşın və avadanlıqlar',tx_h:'Texnika, maşın və avadanlıqların lizinqi',tx_p:'Traktorların, torpaq hazırlama və becərmə texnikasının, səpin və əkin texnikası, biçin və yığım texnikasının, maşın və qoşquların, gübrəsəpən və hazırlayan maşınların, avadanlıq və qoşquların və digər texnikanın lizinqə verilməsi.',tx_u:'Üstünlüklər',tx1:'40%-dək dövlət subsidiyası',tx2:'20%-dən başlayan ilkin ödəniş',tx3:'5 iş günü ərzində rəsmiləşdirmə',tx4:'5 ilədək lizinq maliyyələşdirilməsi',tx5:'5 qabaqcıl ölkənin istehsalçı şirkətləri',
 hy_t:'Damazlıq mal-qara',hy_h:'Damazlıq mal-qaranın lizinqi',hy_p:'Damazlıq heyvandarlıq – kənd təsərrüfatı heyvanlarının damazlıq məqsədilə yetişdirilməsi, təkrar istehsalı, saxlanması və istifadəsi ilə bağlı fəaliyyət sahəsi.\nDamazlıq heyvan – mənşəyi məlum olan, dövlət damazlıq kitabında qeydə alınmış və damazlıq pasportu (şəhadətnaməsi) verilmiş, yüksək məhsuldar, təkrar istehsala yararlı və yaxşılaşdırıcı cins heyvan.',hy_u:'Üstünlüklər',hy1:'60%-dək dövlət subsidiyası',hy2:'25%-dən başlayan ilkin ödəniş',hy3:'3 iş günü ərzində rəsmiləşdirmə',hy4:'3 ilədək lizinq maliyyələşdirilməsi',hy5:'3 qabaqcıl ölkənin damazlıq təsərrüfatları',sv_k:'Kataloqa bax',
-kt_t:'Məhsullar (Kataloq)',kt_h:'Kateqoriyalar',kt_e:'Bu seçimə uyğun məhsul tapılmadı.',kt_n:'Kataloq nümunədir: şəkillər saytın öz fotolarıdır, real məhsullar və qiymətlər admin paneldən əlavə olunacaq.',pp_pr:'Qiymət: sorğu ilə',pp_b1:'Müraciət et',pp_b3:'WhatsApp',pp_ct:'Lizinq şərtləri',pp_rt:'Oxşar məhsullar',
+kt_t:'Məhsullar',kt_h:'Kateqoriyalar',kt_e:'Bu seçimə uyğun məhsul tapılmadı.',kt_n:'Kataloq nümunədir: şəkillər saytın öz fotolarıdır, real məhsullar və qiymətlər admin paneldən əlavə olunacaq.',pp_pr:'Qiymət: sorğu ilə',pp_b1:'Müraciət et',pp_b3:'WhatsApp',pp_ct:'Lizinq şərtləri',pp_rt:'Oxşar məhsullar',
 xb_t:'Xəbərlər',xb_s1:'Son xəbərlər',xb_s2:'Kateqoriyalar',xb_s3:'Əlaqə',xb_m:'Ətraflı oxu',xb_pv:'← Əvvəlki',xb_nx:'Növbəti →',
 ql_t:'Qalereya',fl_t:'Filiallar',fl_tag:'Baş ofis',fl_n:'Hazırda 1 ofis olduğu üçün ünvan «Baş ofis» kimi göstərilir. Yeni filial açıldıqda bu siyahıya əlavə olunacaq.',fl_b:'Xəritədə bax',
 el_t:'Əlaqə',el_f:'Sorğu forması',el_1:'Ünvan',el_2:'Telefon',el_3:'E-poçt',el_4:'İş saatları',
@@ -415,7 +422,7 @@ mehsul:()=>{const p=PID[+ARG]||PR[0],i=p[0],c=cond(p),cat=p[1];const rel=PR.filt
 xeberler:()=>ptitle('xb_t')+band('',`<div class="nlay"><div class="grid g2 news">${NEWS.map((_,i)=>newsCard(i+1)).join('')}</div>${nside()}</div>`),
 xeber:()=>{const i=Math.min(Math.max(+ARG||1,1),NEWS.length),n=NEWS[i-1];return ptitle('nt'+i,['xeberler',tx('m5')])+band('',`<div class="nlay"><article class="art" data-b="art${i}"><span class="dt">${esc(tx('nd'+i))} · ${esc(n.c)}</span>${tx('nx'+i)?E('nx'+i,'p','lead'):''}<div class="pgal lbx">${n.im.map(k=>P(k)).join('')}</div><div class="pn">${i>1?`<a class="btn o sm" href="#xeber-${i-1}">${esc(tx('xb_pv'))}</a>`:'<span></span>'}${i<NEWS.length?`<a class="btn o sm" href="#xeber-${i+1}">${esc(tx('xb_nx'))}</a>`:''}</div></article>${nside()}</div>`)},
 qalereya:()=>ptitle('ql_t')+band('',`<div class="gal lbx">${Array.from({length:12},(_,i)=>P('g'+(i+1))).join('')}</div>`),
-filiallar:()=>ptitle('fl_t')+band('',`<div class="brn" data-b="br1"><div>${E('fl_tag','span','tag')}<h3>${esc(tx('ha1'))}</h3><p class="lm">${esc(tx('ha2'))}</p></div><div><p><a href="${TEL}">${PH}</a></p><p><a href="mailto:${MAIL}">${MAIL}</a></p></div>${E('fl_b','a','btn o sm',`href="${MAPS}" target="_blank" rel="noopener"`)}</div>`),
+filiallar:()=>ptitle('fl_t')+band('',`<div class="brn" data-b="br1"><div>${E('fl_tag','span','tag')}${E('ha1','h3')}${E('ha2','p','lm')}</div><div><p><a href="${TEL}">${PH}</a></p><p><a href="mailto:${MAIL}">${MAIL}</a></p></div>${E('fl_b','a','btn o sm',`href="${MAPS}" target="_blank" rel="noopener"`)}</div>`),
 elaqe:()=>ptitle('el_t')+band('',`<div class="two top"><div class="cinfo" data-b="cinfo">${[['el_1',IC.pin,tx('ha1')+' '+tx('ha2')],['el_2',IC.tel,PH],['el_3',IC.mail,MAIL]].map(([k,ic,v])=>`<div class="ci"><span class="ic">${ic}</span><div>${E(k,'b')}<p>${esc(v)}</p></div></div>`).join('')}<a class="btn o" href="${MAPS}" target="_blank" rel="noopener">${esc(tx('fl_b'))}</a></div><div>${E('el_f','h2')}${form(true)}</div></div>`)+band('soft',sh('pt_e','pt_t')+partners())};
 
 delete V.qalereya;
@@ -461,8 +468,8 @@ function setEdit(){document.body.classList.toggle('editing',ED);root.querySelect
 function calc(){const a=+CV.a,d=+CV.d/100,n=+CV.n,r=+CV.r/1200,p=a*(1-d),m=r?p*r/(1-Math.pow(1+r,-n)):p/n;const set=(i,v)=>{const e=$(i);if(e)e.textContent=v};
  set('c-m',money(m));set('c-p',money(p));set('c-t',money(m*n+a*d));set('o-a',money(a));set('o-d',CV.d+'%');set('o-n',CV.n+' ay');set('o-r',CV.r+'%')}
 function route(){const h=decodeURIComponent(location.hash.slice(1));const [v,...r]=h.split('-');if(V[v]){VW=v;ARG=r.join('-')}else{VW='';ARG=''}}
-function render(){route();root.innerHTML=hdr()+(V[VW]||V[''])()+ftr()+`<a class="wa" href="${WA}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">${IC.wa}</a>`;
- applyCSS();setEdit();calc();dots();$('t-c').value=/^#[0-9a-f]{6}$/i.test(S.c)?S.c:BRAND;
+function render(){syncPR();route();root.innerHTML=hdr()+(V[VW]||V[''])()+ftr()+`<a class="wa" href="${WA}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">${IC.wa}</a>`;
+ postRender();applyCSS();setEdit();calc();dots();$('t-c').value=/^#[0-9a-f]{6}$/i.test(S.c)?S.c:BRAND;
  $('t-pg').value=VIEWS.some(v=>v[0]===location.hash.slice(1))?location.hash.slice(1):VW==='mehsul'?'mehsul-1':VW==='xeber'?'xeber-1':VW;
  selEl=selK?root.querySelector(`[data-b="${selK}"]`):null;place();hidMenu();saveBtn();
  const tk=$('trk');if(tk){tk.addEventListener('scroll',()=>{const i=Math.round(tk.scrollLeft/Math.max(1,tk.clientWidth));if(i!==SI){SI=i;dots()}},{passive:true});if(SI)tk.scrollLeft=SI*tk.clientWidth}}
@@ -479,6 +486,71 @@ function redo(){if(!RE.length){toast('İrəli alınacaq dəyişiklik yoxdur');re
 function saveBtn(){tsv.classList.toggle('dirty',dirty);tsl.textContent=dirty?'Yadda saxla':'Saxlanılıb ✓';$('t-un').disabled=!UN.length;$('t-re').disabled=!RE.length}
 
 const isImg=el=>!!el.dataset.i,isTxt=el=>!!el.dataset.e;
+/* lists: copy / delete items, add / delete text, products */
+const ITEM='.ticks>li,.faq>details,.reps>.rep,.plogo,.brn,.icard,.tl>li,.steps4>li,.cinfo>.ci,.svcard,.stats>.stat,.nx>.n';
+const PR0=PR.map(p=>p.slice());
+const PH_IMG='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7"/><g fill="none" stroke="#9aa7b8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><rect x="290" y="210" width="220" height="160" rx="18"/><circle cx="350" cy="265" r="18"/><path d="M300 360l70-70 50 50 30-30 60 60"/></g><text x="400" y="430" text-anchor="middle" font-family="Arial" font-size="30" fill="#7b8899">Şəkil seçin</text></svg>');
+function syncPR(){const L=S.L&&S.L.pr;PR.length=0;
+ (L||PR0.map(p=>[p[0],p[1]])).forEach(([id,cat])=>{const o=PR0.find(p=>p[0]===id);PR.push([id,cat,o?o[2]:'Yeni məhsul',o?o[3]:'']);if(!ART['pi'+id])ART['pi'+id]=PH_IMG;if(T0['pr'+id]===undefined)T0['pr'+id]='Yeni məhsul'});
+ for(const k in PID)delete PID[k];PR.forEach(p=>PID[p[0]]=p)}
+const prList=()=>{S.L=S.L||{};if(!S.L.pr)S.L.pr=PR0.map(p=>[p[0],p[1]]);return S.L.pr};
+function addProduct(afterId){snap();const L=prList();const ids=L.map(p=>p[0]).concat(PR0.map(p=>p[0]));S.L.prN=Math.max(S.L.prN||0,...ids)+1;const id=S.L.prN;
+ const cur=L.find(p=>p[0]===afterId),cat=cur?cur[1]:(CATS.some(c=>c[0]===ARG)?ARG:CATS[0][0]);S.t['pr'+id]='Yeni məhsul';
+ const pos=cur?L.indexOf(cur)+1:L.length;L.splice(pos,0,[id,cat]);select(null);render();
+ const el=root.querySelector(`[data-b="card${id}"]`);if(el){el.scrollIntoView({block:'center',behavior:'smooth'});select(el)}
+ toast('Yeni məhsul əlavə olundu — adına klikləyib yazın, şəklini dəyişin','good')}
+const cleanK=k=>String(k).replace(/__[a-z0-9]+$/,'');
+function akey(it){if(it.dataset.b)return it.dataset.b;const f=it.querySelector('[data-b]');return f?f.dataset.b:null}
+function itemOf(el){if(!el||el.closest('.prod'))return null;const it=el.matches(ITEM)?el:el.closest(ITEM);return it&&root.contains(it)?it:null}
+function renameKeys(c,id){const all=[c,...c.querySelectorAll('[data-e],[data-i],[data-b]')];
+ all.forEach(e=>{const d=e.dataset;if(!d)return;
+  if(d.e){d.e=d.e+'__'+id;if(S.t[d.e]!==undefined)e.textContent=S.t[d.e]}
+  if(d.i){d.i=d.i+'__'+id;const im=e.tagName==='IMG'?e:e.querySelector('img');if(im&&S.i[d.i])im.src=S.i[d.i]}
+  if(d.b)d.b=d.b+'__'+id})}
+function postRender(){S.x=S.x||[];S.dup=S.dup||{};S.ad=S.ad||{};
+ for(const ak in S.dup){const ids=S.dup[ak];if(!ids||!ids.length)continue;
+  root.querySelectorAll(`[data-b="${CSS.escape(ak)}"]`).forEach(a=>{const it=a.matches(ITEM)?a:a.closest(ITEM);if(!it||it.dataset.cl||akey(it)!==ak)return;let after=it;
+   ids.forEach(id=>{const c=it.cloneNode(true);c.dataset.cl=id;c.dataset.ak=ak;c.classList.remove('rv','in');c.removeAttribute('data-rv');renameKeys(c,id);after.after(c);after=c})})}
+ for(const ak in S.ad){const ks=S.ad[ak];if(!ks||!ks.length)continue;
+  root.querySelectorAll(`[data-b="${CSS.escape(ak)}"]`).forEach(a=>{let after=a;const tag=/^(SPAN|B|A)$/.test(a.tagName)?'span':'p';
+   ks.forEach(k=>{const n=document.createElement(tag);n.className='adtx'+(a.tagName==='P'&&a.className?' '+a.className:'');n.dataset.e=k;n.dataset.b=k;n.dataset.ad=ak;n.textContent=tx(k);after.after(n);after=n})})}
+ root.querySelectorAll('[data-b]').forEach(e=>{if(!S.x.includes(e.dataset.b))return;const it=e.closest(ITEM),t=it&&akey(it)===e.dataset.b?it:e;if(ED)t.classList.add('xdel');else t.remove()});
+ if(VW==='katalog'){const box=root.querySelector('.clay>div:last-child');if(box)box.insertAdjacentHTML('beforeend','<button type="button" class="ed-add padd" data-padd>+ Yeni məhsul əlavə et</button>')}
+ root.querySelectorAll('.ticks,.faq,.reps,.logos').forEach(c=>{const its=[...c.children].filter(x=>x.matches(ITEM));const last=its[its.length-1];if(last)c.insertAdjacentHTML('afterend',`<button type="button" class="ed-add" data-dupl="1">+ ${c.matches('.logos')?'Yeni loqo':'Yeni element'} əlavə et</button>`)});
+ const br=[...root.querySelectorAll('.brn')].pop();if(br)br.insertAdjacentHTML('afterend','<button type="button" class="ed-add" data-dupl="1">+ Yeni filial əlavə et</button>')}
+function dupItem(it){const ak=it.dataset.cl?it.dataset.ak:akey(it);if(!ak)return;snap();const id=(Date.now().toString(36)+Math.random().toString(36).slice(2,5)).toLowerCase();
+ [it,...it.querySelectorAll('[data-e],[data-i]')].forEach(e=>{const d=e.dataset;if(!d)return;if(d.e)S.t[cleanK(d.e)+'__'+id]=tx(d.e);if(d.i&&S.i[d.i])S.i[cleanK(d.i)+'__'+id]=S.i[d.i]});
+ const L=S.dup[ak]=S.dup[ak]||[];const pos=it.dataset.cl?L.indexOf(it.dataset.cl)+1:0;L.splice(pos,0,id);select(null);render();
+ const n=root.querySelector(`[data-cl="${id}"]`);if(n){const te=n.dataset.e?n:n.querySelector('[data-e]'),t=te||(n.dataset.b?n:n.querySelector('[data-b]'));if(t){select(t);if(te){te.focus();const r=document.createRange();r.selectNodeContents(te);const sl=getSelection();sl.removeAllRanges();sl.addRange(r)}}}
+ toast('Yeni element əlavə olundu — mətnini və şəklini dəyişin','good')}
+function delEl(el){const it=itemOf(el),k=el.dataset.b;const tgt=it&&(it===el||akey(it)===k)?it:el;snap();
+ if(tgt.dataset.cl){const ak=tgt.dataset.ak;S.dup[ak]=(S.dup[ak]||[]).filter(x=>x!==tgt.dataset.cl)}
+ else if(el.dataset.ad&&tgt===el){S.ad[el.dataset.ad]=(S.ad[el.dataset.ad]||[]).filter(x=>x!==k)}
+ else{const key=tgt===it?akey(it):k;if(key&&!S.x.includes(key))S.x.push(key)}
+ select(null);render();toast('Silindi. Fikrinizi dəyişsəniz «Geri al» basın')}
+function listSig(el){return (el.closest('.xdel')?'x':'')+(itemOf(el)?'i':'')+(el.closest('.prod')?'p'+el.closest('.prod').dataset.b+(PID[+el.closest('.prod').dataset.b.slice(4)]||[])[1]:'')}
+function listBtns(el){let h='';const pr=el.closest('.prod');
+ if(pr){const id=+pr.dataset.b.slice(4),p=PID[id];return `<span class="cx-g">${btn('padd','+ Yeni məhsul')}${btn('pcat','Kateqoriya: '+esc(tx('cat_'+(p?p[1]:'')))+' ↻')}${btn('pdel','Məhsulu sil','del')}</span>`}
+ if(el.dataset.s)return '';
+ const xd=el.closest('.xdel');if(xd)return `<span class="cx-g">${btn('res','Bərpa et','pri')}</span>`;
+ const it=itemOf(el);if(it)h+=btn('dup','+ Yeni element');
+ if(isTxt(el)&&!(it&&akey(it)===el.dataset.b))h+=btn('addtx','+ Mətn əlavə et');
+ h+=btn('del','Sil','del');return `<span class="cx-g">${h}</span>`}
+function listAct(a,el){
+ if(a==='del'){delEl(el);return true}
+ if(a==='dup'){const it=itemOf(el);if(it)dupItem(it);return true}
+ if(a==='res'){const xd=el.closest('.xdel');snap();const keys=[el.dataset.b];if(xd){keys.push(xd.dataset.b,akey(xd))}S.x=S.x.filter(k=>!keys.includes(k));select(null);render();toast('Bərpa olundu','good');return true}
+ if(a==='addtx'){snap();const k='tx'+Date.now().toString(36);S.t[k]='Yeni mətn';const ak=el.dataset.ad||el.dataset.b;const L=S.ad[ak]=S.ad[ak]||[];const pos=el.dataset.ad?L.indexOf(el.dataset.b)+1:0;L.splice(pos,0,k);select(null);render();
+  const n=root.querySelector(`[data-b="${k}"]`);if(n){select(n);n.focus();const r=document.createRange();r.selectNodeContents(n);const sl=getSelection();sl.removeAllRanges();sl.addRange(r)}toast('Yeni mətn əlavə olundu — yazmağa başlayın','good');return true}
+ const pr=el.closest('.prod');if(!pr)return false;const id=+pr.dataset.b.slice(4);
+ if(a==='padd'){addProduct(id);return true}
+ if(a==='pdel'){snap();const L=prList();const i=L.findIndex(p=>p[0]===id);if(i>=0)L.splice(i,1);select(null);render();toast('Məhsul silindi. Fikrinizi dəyişsəniz «Geri al» basın');return true}
+ if(a==='pcat'){snap();const L=prList(),p=L.find(x=>x[0]===id);if(p){const ks=CATS.map(c=>c[0]);p[1]=ks[(ks.indexOf(p[1])+1)%ks.length]}render();const n=root.querySelector(`[data-b="card${id}"]`);if(n)select(n);return true}
+ return false}
+document.addEventListener('click',e=>{if(!ED)return;const b=e.target.closest('[data-padd],[data-dupl]');if(!b)return;e.preventDefault();e.stopPropagation();
+ if(b.dataset.padd!==undefined){addProduct(null);return}
+ const its=[...(b.previousElementSibling&&b.previousElementSibling.matches('.brn')?root.querySelectorAll('.brn'):b.previousElementSibling.children)].filter(x=>x.matches(ITEM));const last=its[its.length-1];if(last)dupItem(last)},true);
+
 function kind(el){return isImg(el)?'Şəkil':isTxt(el)?'Mətn':el.dataset.s?'Bölmə: '+NM[el.dataset.s]:'Blok'}
 function select(el){selEl=el;selK=el?el.dataset.b:null;ADV=false;place();hv.style.display='none'}
 function place(){if(!ED||!selEl||!selEl.isConnected){sel.style.display='none';ctx.style.display='none';return}
@@ -491,10 +563,11 @@ function ctxRender(r){const el=selEl,s=el.closest('[data-s]'),b=S.b[selK]||{},ha
  else h+=btn('w-','Kiçilt','dk')+btn('w+','Böyüt','dk');
  if(el.parentElement&&el.parentElement.closest('[data-b]'))h+=btn('par','Bütün bloku seç');
  if(s)h+=`<span class="cx-g">${btn('up','↑ Bölmə yuxarı')}${btn('dn','↓ Aşağı')}${btn('hd','Gizlət')}</span>`;
+ h+=listBtns(el);
  if(has)h+=btn('rst','Əvvəlki görünüş','dk');
  h+=btn('adv',ADV?'Dəqiq ölçü ▴':'Dəqiq ölçü ▾','dk')+btn('x','Hazırdır','ok');
  if(ADV){const rr=el.getBoundingClientRect();h+=`<div class="cx-adv"><label>Sağa / sola<input type="number" data-p="x" value="${b.x||0}"></label><label>Yuxarı / aşağı<input type="number" data-p="y" value="${b.y||0}"></label><label>En, px<input type="number" data-p="w" min="20" value="${Math.round(b.w||rr.width)}"></label><label>Hündürlük, px<input type="number" data-p="h" min="10" value="${Math.round(b.h||rr.height)}"></label><label>Şrift, px<input type="number" data-p="f" min="8" value="${Math.round(b.f||parseFloat(getComputedStyle(el).fontSize))}"></label></div>`}
- const ck=selK+'|'+ADV+'|'+has+'|'+!!s+(ADV?JSON.stringify(b):'');if(ctx.dataset.k!==ck&&!(ADV&&ctx.contains(document.activeElement))){ctx.innerHTML=h;ctx.dataset.k=ck}
+ const ck=selK+'|'+ADV+'|'+has+'|'+!!s+'|'+listSig(el)+(ADV?JSON.stringify(b):'');if(ctx.dataset.k!==ck&&!(ADV&&ctx.contains(document.activeElement))){ctx.innerHTML=h;ctx.dataset.k=ck}
  ctx.style.display='flex';if(matchMedia('(max-width:700px)').matches){ctx.style.left='';ctx.style.top='';return}
  const cw=ctx.offsetWidth,ch=ctx.offsetHeight,top=$('eb').offsetHeight+8;let y=r.top-ch-40;if(y<top)y=r.bottom+12;if(y+ch>innerHeight-8)y=Math.max(top,innerHeight-ch-8);
  ctx.style.left=Math.max(8,Math.min(r.left,innerWidth-cw-8))+'px';ctx.style.top=y+'px'}
@@ -508,6 +581,7 @@ function act(a){const el=selEl;if(!el)return;const b=()=>bOf(),r=el.getBoundingC
  if(a==='par'){select(el.parentElement.closest('[data-b]'));return}
  if(a==='adv'){ADV=!ADV;place();return}
  if(a==='up'||a==='dn'||a==='hd'){secOp(a);return}
+ if(listAct(a,el))return;
  if(!wide()){toast('Ölçü və yer dəyişikliyi kompüter ekranında (900 px-dən geniş) işləyir');return}
  snap();
  if(a==='fs-'||a==='fs+'){const f=b().f||parseFloat(getComputedStyle(el).fontSize);b().f=Math.max(8,Math.round(f+(a==='fs+'?2:-2)))}
@@ -550,7 +624,7 @@ function askPw(){let m=$('pwm');if(!m){m=document.createElement('div');m.id='pwm
   er.textContent=st===401?'Parol yanlışdır':st===503?'Verilənlər bazası qoşulmayıb — Vercel-də Upstash Redis-i qoşun':'Serverlə əlaqə alınmadı, bir az sonra yenidən cəhd edin';er.hidden=false;$('pwi').select()}}
  $('pwe').hidden=true;$('pwi').value='';m.hidden=false;setTimeout(()=>$('pwi').focus(),30)}
 function setED(on){if(on&&!edPw()){askPw();return}ED=on;document.body.classList.toggle('editing',ED);if(!ED){select(null);$('mo').hidden=true;hv.style.display='none';if(document.activeElement)document.activeElement.blur();if(dirty)toast('Dəyişikliklər hələ yadda saxlanmayıb — redaktəyə qayıdıb «Yadda saxla» basın','err')}
- else{if(!lsGet('gl4-help'))openModal('help');else toast('Dəyişmək istədiyiniz yerə klikləyin')}setEdit();place();saveBtn()}
+ else{if(!lsGet('gl4-help'))openModal('help');else toast('Dəyişmək istədiyiniz yerə klikləyin')}render();saveBtn()}
 function openModal(id){$(id).hidden=false;const f=$(id).querySelector('button.pri,button.danger,button');if(f)f.focus()}
 function closeModals(){for(const id of['help','cf']){if(!$(id).hidden){$(id).hidden=true;if(id==='help')lsSet('gl4-help','1')}}}
 

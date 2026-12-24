@@ -22,8 +22,13 @@ README.md      bu təlimat
 
 1. Saytı açın və sol aşağıdakı **«Saytı redaktə et»** düyməsini basın. Parol soruşulur: **abc111**. Parol həmin brauzer pəncərəsi bağlanana qədər yadda qalır.
 2. Mətnə klikləyib yazın, şəkilə klikləyib **«Şəkli dəyiş»** seçin, blokların ölçüsünü və yerini dəyişin.
-3. Yuxarıdakı yaşıl **«Yadda saxla»** düyməsini basın.
-4. Saxlanandan sonra saytı açan hər kəs dəyişiklikləri görür.
+3. Əlavə etmək və silmək:
+   - **Mətn:** mətnə klikləyin → **«+ Mətn əlavə et»** onun altına yeni paraqraf əlavə edir, **«Sil»** mətni silir.
+   - **Siyahılar** (üstünlüklər, tərəfdaş loqoları, suallar, hesabatlar, filiallar): siyahının altındakı göy **«+ … əlavə et»** düyməsi və ya elementə klikləyib **«+ Yeni element»** yeni element yaradır. **«Sil»** elementi silir.
+   - **Məhsullar:** Məhsullar səhifəsində aşağıdakı **«+ Yeni məhsul əlavə et»** düyməsi. Məhsula klikləyəndə **«Kateqoriya ↻»** və **«Məhsulu sil»** düymələri çıxır.
+   - Redaktə rejimində silinmiş elementlər solğun qırmızı çərçivə ilə görünür. Onu seçib **«Bərpa et»** basmaq olar. Ziyarətçilər silinmiş elementləri görmür.
+4. Yuxarıdakı yaşıl **«Yadda saxla»** düyməsini basın.
+5. Saxlanandan sonra saytı açan hər kəs dəyişiklikləri görür.
 
 Qeydlər:
 
